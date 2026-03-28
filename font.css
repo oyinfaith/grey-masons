@@ -1,0 +1,8 @@
+@font-face {
+    font-family:"TT Commons";
+    src: url('font/tt-commons-cufonfonts-1/TT\ Commons\ Light.otf');
+}
+
+.TT-Commons{
+    font-family: 'TT Commons';
+}
